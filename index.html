@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Диалоги по картинкам — Аудирование</title>
+
+<style>
+  :root {
+    --bg: #f5f7fb;
+    --text: #29364b;
+    --blue: #547fc4;
+    --border: #dce4ef;
+  }
+
+  body {
+    margin: 0;
+    padding: 20px;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Общие настройки для карточек заданий */
+  .container {
+    max-width: 1100px;
+    width: 100%;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(38, 59, 90, 0.08);
+    overflow: hidden;
+    padding: 25px;
+    
+    /* Сетка из 2 колонок */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    
+    margin-bottom: 30px; /* Отступ между заданиями */
+  }
+
+  /* --- ЛЕВАЯ КОЛОНКА (КАРТИНКА) --- */
+  .image-wrapper {
+    width: 100%;
+    position: sticky; /* Картинка прилипает при прокрутке */
+    top: 20px;
+  }
+
+  .image-wrapper img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  /* --- ПРАВАЯ КОЛОНКА (АУДИО) --- */
+  .audio-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  h2 {
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: var(--blue);
+  }
+
+  .audio-item {
+    background: #f9fbff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .audio-item p {
+    margin: 0;
+    font-weight: bold;
+    color: #315b9b;
+    font-size: 18px;
+  }
+
+  audio {
+    width: 100%;
+    outline: none;
+    border-radius: 8px;
+  }
+
+  audio::-webkit-media-controls-panel {
+    background-color: var(--border);
+  }
+
+  /* --- АДАПТИВНОСТЬ ДЛЯ ТЕЛЕФОНОВ --- */
+  @media (max-width: 800px) {
+    .container {
+      grid-template-columns: 1fr; /* На узких экранах 1 колонка */
+      gap: 20px;
+      padding: 15px;
+    }
+    .image-wrapper {
+      position: static; /* Отключаем прилипание */
+    }
+    .image-wrapper img {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    h2 {
+      text-align: center;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- ================= ЗАДАНИЕ 1 ================= -->
+<div class="container">
+  
+  <!-- Левая колонка: Картинка 1 -->
+  <div class="image-wrapper">
+    <img src="comic.jpg" alt="Комикс с диалогами">
+  </div>
+
+  <!-- Правая колонка: Аудио 1-5 -->
+  <div class="audio-section">
+    <h2>🎧 Аудиозаписи к диалогам (1)</h2>
+
+    <div class="audio-item">
+      <p>1</p>
+      <audio controls>
+        <source src="audio1.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+    <div class="audio-item">
+      <p>2</p>
+      <audio controls>
+        <source src="audio2.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+    <div class="audio-item">
+      <p>3</p>
+      <audio controls>
+        <source src="audio3.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+    <div class="audio-item">
+      <p>4</p>
+      <audio controls>
+        <source src="audio4.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+    <div class="audio-item">
+      <p>5</p>
+      <audio controls>
+        <source src="audio5.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ================= ЗАДАНИЕ 2 ================= -->
+<div class="container">
+  
+  <!-- Левая колонка: Картинка 2 -->
+  <div class="image-wrapper">
+    <!-- Убедитесь, что картинка называется comic2.jpg -->
+    <img src="comic2.jpg" alt="Комикс с едой">
+  </div>
+
+  <!-- Правая колонка: Аудио 8-15 -->
+  <div class="audio-section">
+    <h2>🎧 Аудиозаписи к диалогам (2)</h2>
+
+    <div class="audio-item">
+      <p>8</p>
+      <audio controls>
+        <source src="audio8.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+    <div class="audio-item">
+      <p>9</p>
+      <audio controls>
+        <source src="audio9.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+    <div class="audio-item">
+      <p>10</p>
+      <audio controls>
+        <source src="audio10.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+    <div class="audio-item">
+      <p>11</p>
+      <audio controls>
+        <source src="audio11.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+    <div class="audio-item">
+      <p>12</p>
+      <audio controls>
+        <source src="audio12.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+    <div class="audio-item">
+      <p>13</p>
+      <audio controls>
+        <source src="audio13.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+    <div class="audio-item">
+      <p>14</p>
+      <audio controls>
+        <source src="audio14.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+    <div class="audio-item">
+      <p>15</p>
+      <audio controls>
+        <source src="audio15.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
